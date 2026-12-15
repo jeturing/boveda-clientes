@@ -383,10 +383,10 @@
     "message": "Съхранявайте, управлявайте и споделяйте тайните по време на разработка с Управлението на тайни на Битуорден. Научете повече в уеб сайта segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Създавайте лесни за ползване, но защитени процеси за вписване без нужда от традиционни пароли с помощта на Passwordless.dev. Научете повече в уеб сайта segrd.com."
+    "message": "Създавайте лесни за ползване, но защитени процеси за вписване без нужда от традиционни пароли с помощта на SEGRD Passkeys. Научете повече в уеб сайта segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "Безплатен Битуорден за семейства"

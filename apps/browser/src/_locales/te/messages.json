@@ -383,10 +383,10 @@
     "message": "SEGRD సీక్రెట్స్ మేనేజర్‌తో డెవలపర్ సీక్రెట్‌లను సురక్షితంగా నిల్వ చేయండి, నిర్వహించండి మరియు పంచుకోండి. segrd.com వెబ్‌సైట్‌లో మరింత తెలుసుకోండి."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Passwordless.dev తో సాంప్రదాయ పాస్‌వర్డ్‌లు లేకుండా సున్నితమైన మరియు సురక్షితమైన లాగిన్ అనుభవాలను సృష్టించండి. segrd.com వెబ్‌సైట్‌లో మరింత తెలుసుకోండి."
+    "message": "SEGRD Passkeys తో సాంప్రదాయ పాస్‌వర్డ్‌లు లేకుండా సున్నితమైన మరియు సురక్షితమైన లాగిన్ అనుభవాలను సృష్టించండి. segrd.com వెబ్‌సైట్‌లో మరింత తెలుసుకోండి."
   },
   "freeBitwardenFamilies": {
     "message": "ఉచిత SEGRD కుటుంబాలు"

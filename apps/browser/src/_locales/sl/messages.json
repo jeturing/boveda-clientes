@@ -383,10 +383,10 @@
     "message": "Varno shranjujte, upravljajte in delite razvijalske skrivnosti z SEGRD Secrets Manager. Več na spletnem mestu segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Ustvarite gladke in varne prijavne izkušnje brez tradicionalnih gesel s Passwordless.dev. Več na spletnem mestu segrd.com."
+    "message": "Ustvarite gladke in varne prijavne izkušnje brez tradicionalnih gesel s SEGRD Passkeys. Več na spletnem mestu segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "Brezplačni SEGRD Families"

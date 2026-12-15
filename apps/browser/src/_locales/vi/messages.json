@@ -383,10 +383,10 @@
     "message": "Lưu trữ, quản lý và chia sẻ các thông tin bí mật của nhà phát triển một cách an toàn với Trình quản lý Bí mật SEGRD. Tìm hiểu thêm trên trang web segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Tạo trải nghiệm đăng nhập mượt mà và an toàn không cần mật khẩu truyền thống với Passwordless.dev. Tìm hiểu thêm trên trang web segrd.com."
+    "message": "Tạo trải nghiệm đăng nhập mượt mà và an toàn không cần mật khẩu truyền thống với SEGRD Passkeys. Tìm hiểu thêm trên trang web segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "Gói SEGRD cho Gia đình miễn phí"

@@ -383,10 +383,10 @@
     "message": "SEGRD シークレットマネージャーで開発者向けシークレットを安全に保管、管理、共有できます。詳細は segrd.com ウェブサイトをご覧ください。"
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Passwordless.dev でスムーズで安全なログイン体験を無料で提供します。segrd.com のウェブサイトで詳細をご覧ください。"
+    "message": "SEGRD Passkeys でスムーズで安全なログイン体験を無料で提供します。segrd.com のウェブサイトで詳細をご覧ください。"
   },
   "freeBitwardenFamilies": {
     "message": "無料 SEGRD ファミリー"

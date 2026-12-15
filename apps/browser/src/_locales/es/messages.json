@@ -383,10 +383,10 @@
     "message": "Almacena, administra y comparte de forma segura secretos de desarrollador con SEGRD Secrets Manager. Obtén más información en el sitio web de segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Crea experiencias de inicio de sesión fluidas y seguras, libres de contraseñas tradicionales, con Passwordless.dev. Obtén más información en el sitio web de segrd.com."
+    "message": "Crea experiencias de inicio de sesión fluidas y seguras, libres de contraseñas tradicionales, con SEGRD Passkeys. Obtén más información en el sitio web de segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "SEGRD Familias gratis"

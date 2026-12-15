@@ -383,10 +383,10 @@
     "message": "Αποθηκεύστε και μοιραστείτε μυστικά προγραμματιστών με τον Διαχειριστή SEGRD Secrets. Μάθετε περισσότερα στον ιστότοπο segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Δημιουργήστε ομαλές και ασφαλείς εμπειρίες σύνδεσης δωρεάν από παραδοσιακούς κωδικούς πρόσβασης με το Passwordless.dev. Μάθετε περισσότερα στην ιστοσελίδα segrd.com."
+    "message": "Δημιουργήστε ομαλές και ασφαλείς εμπειρίες σύνδεσης δωρεάν από παραδοσιακούς κωδικούς πρόσβασης με το SEGRD Passkeys. Μάθετε περισσότερα στην ιστοσελίδα segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "Δωρεάν SEGRD για οικογένειες"

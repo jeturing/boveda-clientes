@@ -383,10 +383,10 @@
     "message": "SEGRD Secrets Manager සමඟ සංවර්ධක රහස් ආරක්ෂිතව ගබඩා කරන්න, කළමනාකරණය කරන්න සහ බෙදාගන්න. segrd.com වෙබ් අඩවියේ තවත් දැනගන්න."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Passwordless.dev සමඟ සාම්ප්‍රදායික මුරපදවලින් තොර සුමට සහ ආරක්ෂිත පිවිසුම් අත්දැකීම් නිර්මාණය කරන්න. segrd.com වෙබ් අඩවියේ තවත් දැනගන්න."
+    "message": "SEGRD Passkeys සමඟ සාම්ප්‍රදායික මුරපදවලින් තොර සුමට සහ ආරක්ෂිත පිවිසුම් අත්දැකීම් නිර්මාණය කරන්න. segrd.com වෙබ් අඩවියේ තවත් දැනගන්න."
   },
   "freeBitwardenFamilies": {
     "message": "නොමිලේ SEGRD පවුල්"

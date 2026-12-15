@@ -383,10 +383,10 @@
     "message": "SEGRD လျှို့ဝှက်ချက်များ မန်နေဂျာဖြင့် ဆော့ဖ်ဝဲရေးသားသူ၏ လျှို့ဝှက်ချက်များကို လုံခြုံစွာ သိမ်းဆည်းပါ၊ စီမံပါနှင့် မျှဝေပါ။ segrd.com ဝဘ်ဆိုက်တွင် ပိုမိုလေ့လာပါ။"
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Passwordless.dev ဖြင့် ရိုးရာစကားဝှက်များမလိုဘဲ ချောမွေ့လုံခြုံသော လော့ဂ်အင်အတွေ့အကြုံများ ဖန်တီးပါ။ segrd.com ဝဘ်ဆိုက်တွင် ပိုမိုလေ့လာပါ။"
+    "message": "SEGRD Passkeys ဖြင့် ရိုးရာစကားဝှက်များမလိုဘဲ ချောမွေ့လုံခြုံသော လော့ဂ်အင်အတွေ့အကြုံများ ဖန်တီးပါ။ segrd.com ဝဘ်ဆိုက်တွင် ပိုမိုလေ့လာပါ။"
   },
   "freeBitwardenFamilies": {
     "message": "အခမဲ့ SEGRD မိသားစုများ"

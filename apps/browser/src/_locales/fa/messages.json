@@ -383,10 +383,10 @@
     "message": "اسرار توسعه دهنده را با مدیر اسرا SEGRD به‌صورت ایمن ذخیره، مدیریت و به اشتراک بگذارید. برای اطلاعات بیشتر به وب‌سایت segrd.com مراجعه کنید."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "با استفاده از Passwordless.dev تجربه‌های ورود روان و ایمنی را بدون نیاز به کلمات عبور سنتی ایجاد کنید. برای اطلاعات بیشتر به وب‌سایت segrd.com مراجعه کنید."
+    "message": "با استفاده از SEGRD Passkeys تجربه‌های ورود روان و ایمنی را بدون نیاز به کلمات عبور سنتی ایجاد کنید. برای اطلاعات بیشتر به وب‌سایت segrd.com مراجعه کنید."
   },
   "freeBitwardenFamilies": {
     "message": "خانواده‌های رایگان SEGRD"

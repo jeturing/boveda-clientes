@@ -383,10 +383,10 @@
     "message": "SEGRD Sirr Meneceri ilə gəlişdirici sirlərini güvənli bir şəkildə saxlayın, idarə edin və paylaşın. Daha ətraflı segrd.com veb saytında öyrənə bilərsiniz."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Passwordless.dev ilə ənənəvi parollardan azad, problemsiz və güvənli giriş təcrübələri yaradın. Daha ətraflı segrd.com veb saytında öyrənə bilərsiniz."
+    "message": "SEGRD Passkeys ilə ənənəvi parollardan azad, problemsiz və güvənli giriş təcrübələri yaradın. Daha ətraflı segrd.com veb saytında öyrənə bilərsiniz."
   },
   "freeBitwardenFamilies": {
     "message": "Ödənişsiz SEGRD Ailələri"

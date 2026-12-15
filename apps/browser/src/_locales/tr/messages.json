@@ -383,10 +383,10 @@
     "message": "Geliştirici gizli anahtarlarınızı SEGRD Secrets Manager ile güvenli bir şekilde saklayın, yönetin ve paylaşın. Daha fazla bilgi için segrd.com web sitesini ziyaret edin."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Passwordless.dev ile geleneksel parolalara ihtiyaç duymadan sorunsuz ve güvenli oturum açma deneyimleri oluşturun. Daha fazla bilgi için segrd.com web sitesini ziyaret edin."
+    "message": "SEGRD Passkeys ile geleneksel parolalara ihtiyaç duymadan sorunsuz ve güvenli oturum açma deneyimleri oluşturun. Daha fazla bilgi için segrd.com web sitesini ziyaret edin."
   },
   "freeBitwardenFamilies": {
     "message": "Ücretsiz SEGRD Families"

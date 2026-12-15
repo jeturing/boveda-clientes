@@ -383,10 +383,10 @@
     "message": "Bezpečně ukládá, spravuje a sdílí tajné klíče vývojáře se správcem tajných klíčů SEGRDu. Více informací naleznete na stránkách segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "S heslem Passwordless.dev vytvořte hladký a bezpečný přístup bez tradičních hesel. Další informace naleznete na stránkách segrd.com."
+    "message": "S heslem SEGRD Passkeys vytvořte hladký a bezpečný přístup bez tradičních hesel. Další informace naleznete na stránkách segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "SEGRD pro rodinu zdarma"

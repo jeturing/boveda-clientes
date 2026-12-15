@@ -383,10 +383,10 @@
     "message": "বিটওয়ার্ডেন সিক্রেটস ম্যানেজার দিয়ে ডেভেলপার সিক্রেট নিরাপদে সংরক্ষণ, পরিচালনা এবং শেয়ার করুন। segrd.com ওয়েবসাইটে আরও জানুন।"
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Passwordless.dev দিয়ে ঐতিহ্যবাহী পাসওয়ার্ড থেকে মুক্ত মসৃণ এবং নিরাপদ লগইন অভিজ্ঞতা তৈরি করুন। segrd.com ওয়েবসাইটে আরও জানুন।"
+    "message": "SEGRD Passkeys দিয়ে ঐতিহ্যবাহী পাসওয়ার্ড থেকে মুক্ত মসৃণ এবং নিরাপদ লগইন অভিজ্ঞতা তৈরি করুন। segrd.com ওয়েবসাইটে আরও জানুন।"
   },
   "freeBitwardenFamilies": {
     "message": "বিনামূল্যে বিটওয়ার্ডেন Families"

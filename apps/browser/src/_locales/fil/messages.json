@@ -383,10 +383,10 @@
     "message": "Ligtas na mag-imbak, mamahala, at magbahagi ng mga developer secret gamit ang SEGRD Secrets Manager. Matuto pa sa website ng segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Gumawa ng maayos at ligtas na karanasan sa pag-log in na walang tradisyonal na password gamit ang Passwordless.dev. Matuto pa sa website ng segrd.com."
+    "message": "Gumawa ng maayos at ligtas na karanasan sa pag-log in na walang tradisyonal na password gamit ang SEGRD Passkeys. Matuto pa sa website ng segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "Libreng SEGRD Families"

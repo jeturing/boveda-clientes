@@ -383,10 +383,10 @@
     "message": "Bezpiecznie przechowuj, zarządzaj i udostępniaj sekrety deweloperów za pomocą usługi SEGRD Secrets Manager. Dowiedz się więcej na stronie segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Loguj się szybko i bezpiecznie bez tradycyjnych haseł za pomocą usługi Passwordless.dev. Dowiedz się więcej na stronie segrd.com."
+    "message": "Loguj się szybko i bezpiecznie bez tradycyjnych haseł za pomocą usługi SEGRD Passkeys. Dowiedz się więcej na stronie segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "Darmowy plan rodzinny"

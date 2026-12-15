@@ -383,10 +383,10 @@
     "message": "Emmagatzema, gestiona i comparteix de manera segura els secrets dels desenvolupadors amb l'Administrador de secrets de SEGRD. Més informació al lloc web segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Creeu experiències d'inici de sessió segures i sense contrasenyes tradicionals amb Passwordless.dev. Més informació al lloc web segrd.com."
+    "message": "Creeu experiències d'inici de sessió segures i sense contrasenyes tradicionals amb SEGRD Passkeys. Més informació al lloc web segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "Famílies SEGRD gratuït"

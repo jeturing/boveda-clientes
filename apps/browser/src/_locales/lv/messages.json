@@ -383,10 +383,10 @@
     "message": "Droša izstrādātāju noslēpumu uzglabāšana, pārvaldīšana un kopīgošana ar SEGRD noslēpumu pārvaldnieku. Vairāk var uzzināt tīmekļvietnē segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Plūdenu un drošu pieteikšanās pieredžu, kas ir brīvas no ierastajām parolēm, izveidošana ar Passwordless.dev. Vairāk var uzzināt tīmekļvietnē segrd.com."
+    "message": "Plūdenu un drošu pieteikšanās pieredžu, kas ir brīvas no ierastajām parolēm, izveidošana ar SEGRD Passkeys. Vairāk var uzzināt tīmekļvietnē segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "Bezmaksas SEGRD ģimenēm"

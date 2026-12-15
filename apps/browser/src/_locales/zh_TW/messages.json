@@ -383,10 +383,10 @@
     "message": "透過 SEGRD 機密管理器安全地儲存、管理並分享開發人員機密。請前往 segrd.com 網站了解更多。"
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "使用 Passwordless.dev 建立流暢且安全的登入體驗，無需使用傳統密碼。在 SEGRD 網站上了解更多。"
+    "message": "使用 SEGRD Passkeys 建立流暢且安全的登入體驗，無需使用傳統密碼。在 SEGRD 網站上了解更多。"
   },
   "freeBitwardenFamilies": {
     "message": "免費的 SEGRD 家庭方案"

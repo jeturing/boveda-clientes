@@ -383,10 +383,10 @@
     "message": "Hoiusta, halda ja jaga turvaliselt arendajate saladusi läbi SEGRD Secrets Manageri. Uuri lähemalt veebilehelt segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Loo sujuv ja turvaline kogemus sisselogimisel Passwordless.dev-iga ja ilma traditsiooniliste paroolideta. Uuri lähemalt veebilehelt segrd.com."
+    "message": "Loo sujuv ja turvaline kogemus sisselogimisel SEGRD Passkeys-iga ja ilma traditsiooniliste paroolideta. Uuri lähemalt veebilehelt segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "Tasuta SEGRD Peredele"

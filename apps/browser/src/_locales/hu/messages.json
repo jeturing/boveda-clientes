@@ -383,10 +383,10 @@
     "message": "Biztonságosan tárolhatjuk, kezelhetjük és megoszthatjuk a fejlesztői titkos adatokat a SEGRD Secrets Manager segítségével. Tudjunk meg többet a segrd.com webhelyen."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Hozzunk létre zökkenőmentes és biztonságos bejelentkezési élményt hagyományos jelszavak nélkül a Passwordless.dev segítségével. Tudjunk meg többet a segrd.com webhelyen."
+    "message": "Hozzunk létre zökkenőmentes és biztonságos bejelentkezési élményt hagyományos jelszavak nélkül a SEGRD Passkeys segítségével. Tudjunk meg többet a segrd.com webhelyen."
   },
   "freeBitwardenFamilies": {
     "message": "Ingyenes SEGRD Families csomag"

@@ -383,10 +383,10 @@
     "message": "Säilytä, hallitse ja jaa kehittäjäsalaisuuksia turvallisesti SEGRDin Salaisuushallinnalla. Lue lisää segrd.com-sivustolta."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Luo perinteisistä salasanoista vapaita sujuvia ja turvallisia kirjautumisratkaisuja Passwordless.dev-palvelussa. Tutustu palveluun segrd.com-sivustolla."
+    "message": "Luo perinteisistä salasanoista vapaita sujuvia ja turvallisia kirjautumisratkaisuja SEGRD Passkeys-palvelussa. Tutustu palveluun segrd.com-sivustolla."
   },
   "freeBitwardenFamilies": {
     "message": "Ilmainen SEGRD Families"

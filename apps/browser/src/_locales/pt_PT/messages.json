@@ -383,10 +383,10 @@
     "message": "Armazene, faça a gestão e partilhe de forma segura os segredos dos programadores com o Gestor de Segredos SEGRD. Saiba mais no site segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Crie experiências de início de sessão suaves e seguras, livre de palavras-passe tradicionais, com o Passwordless.dev. Saiba mais no site segrd.com."
+    "message": "Crie experiências de início de sessão suaves e seguras, livre de palavras-passe tradicionais, com o SEGRD Passkeys. Saiba mais no site segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "Plano Familiar gratuito SEGRD"

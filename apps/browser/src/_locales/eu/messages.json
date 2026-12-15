@@ -383,10 +383,10 @@
     "message": "Modu seguruan gorde, kudeatu eta partekatu garatzaileen sekretuak SEGRD Secrets Manager-ekin. Ikasi gehiago segrd.com webgunean."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Sortu saio-hasiera esperientzia leun eta seguruak pasahitz tradizionalik gabe Passwordless.dev-rekin. Ikasi gehiago segrd.com webgunean."
+    "message": "Sortu saio-hasiera esperientzia leun eta seguruak pasahitz tradizionalik gabe SEGRD Passkeys-rekin. Ikasi gehiago segrd.com webgunean."
   },
   "freeBitwardenFamilies": {
     "message": "Doako SEGRD Familiak"

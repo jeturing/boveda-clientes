@@ -383,10 +383,10 @@
     "message": "SEGRD ସିକ୍ରେଟ୍ ପରିଚାଳକ ସହିତ ଡେଭଲପର ସିକ୍ରେଟଗୁଡ଼ିକୁ ସୁରକ୍ଷିତ ଭାବରେ ସଞ୍ଚୟ, ପରିଚାଳନା ଏବଂ ସେୟାର କରନ୍ତୁ। segrd.com ୱେବସାଇଟରେ ଅଧିକ ଜାଣନ୍ତୁ।"
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Passwordless.dev ସହିତ ପାରମ୍ପରିକ ପାସୱାର୍ଡରୁ ମୁକ୍ତ ସୁଗମ ଏବଂ ସୁରକ୍ଷିତ ଲଗଇନ୍ ଅନୁଭୂତି ସୃଷ୍ଟି କରନ୍ତୁ। segrd.com ୱେବସାଇଟରେ ଅଧିକ ଜାଣନ୍ତୁ।"
+    "message": "SEGRD Passkeys ସହିତ ପାରମ୍ପରିକ ପାସୱାର୍ଡରୁ ମୁକ୍ତ ସୁଗମ ଏବଂ ସୁରକ୍ଷିତ ଲଗଇନ୍ ଅନୁଭୂତି ସୃଷ୍ଟି କରନ୍ତୁ। segrd.com ୱେବସାଇଟରେ ଅଧିକ ଜାଣନ୍ତୁ।"
   },
   "freeBitwardenFamilies": {
     "message": "ମାଗଣା SEGRD ପରିବାର"

@@ -383,10 +383,10 @@
     "message": "SEGRD Secrets Manager менен иштеп чыгуучунун сырларын коопсуз сактаңыз, башкарыңыз жана бөлүшүңүз. Кененирээк segrd.com сайтынан билиңиз."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Passwordless.dev менен салттуу сырсөздөрдөн эркин, жылмакай жана коопсуз кирүү тажрыйбасын түзүңүз. Кененирээк segrd.com сайтынан билиңиз."
+    "message": "SEGRD Passkeys менен салттуу сырсөздөрдөн эркин, жылмакай жана коопсуз кирүү тажрыйбасын түзүңүз. Кененирээк segrd.com сайтынан билиңиз."
   },
   "freeBitwardenFamilies": {
     "message": "Үй-бүлө үчүн акысыз SEGRD"

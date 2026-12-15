@@ -383,10 +383,10 @@
     "message": "უსაფრთხოდ შეინახეთ, მართეთ და გააზიარეთ დეველოპერის საიდუმლოებები SEGRD საიდუმლოებების მენეჯერით. გაიგეთ მეტი segrd.com ვებსაიტზე."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "შექმენით გლუვი და უსაფრთხო შესვლის გამოცდილება ტრადიციული პაროლების გარეშე Passwordless.dev-ით. გაიგეთ მეტი segrd.com ვებსაიტზე."
+    "message": "შექმენით გლუვი და უსაფრთხო შესვლის გამოცდილება ტრადიციული პაროლების გარეშე SEGRD Passkeys-ით. გაიგეთ მეტი segrd.com ვებსაიტზე."
   },
   "freeBitwardenFamilies": {
     "message": "უფასო SEGRD ოჯახები"

@@ -383,10 +383,10 @@
     "message": "Gallwch storio, rheoli a rhannu cyfrinachau datblygwyr yn ddiogel gyda Rheolydd Cyfrinachau SEGRD. Dysgwch fwy ar wefan segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Crëwch brofiadau mewngofnodi llyfn a diogel heb gyfrineiriau traddodiadol gyda Passwordless.dev. Dysgwch fwy ar wefan segrd.com."
+    "message": "Crëwch brofiadau mewngofnodi llyfn a diogel heb gyfrineiriau traddodiadol gyda SEGRD Passkeys. Dysgwch fwy ar wefan segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "SEGRD Families Am Ddim"

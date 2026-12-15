@@ -383,10 +383,10 @@
     "message": "使用 SEGRD Secrets Manager 安全地存储、管理以及共享开发人员的机密。访问 segrd.com 网站了解更多信息。"
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "使用 Passwordless.dev 摆脱传统密码束缚，打造流畅且安全的登录体验。访问 segrd.com 网站了解更多信息。"
+    "message": "使用 SEGRD Passkeys 摆脱传统密码束缚，打造流畅且安全的登录体验。访问 segrd.com 网站了解更多信息。"
   },
   "freeBitwardenFamilies": {
     "message": "免费 SEGRD 家庭版"

@@ -383,10 +383,10 @@
     "message": "אחסן, נהל, ושתף בבטחה סודות מפתח עם מנהל הסודות של SEGRD. למד עוד באתר האינטרנט segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "צור חוויית כניסה חלקה ובטוחה חופשית מסיסמאות מסורתיות עם Passwordless.dev. למד עוד באתר האינטרנט segrd.com."
+    "message": "צור חוויית כניסה חלקה ובטוחה חופשית מסיסמאות מסורתיות עם SEGRD Passkeys. למד עוד באתר האינטרנט segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "SEGRD למשפחות בחינם"

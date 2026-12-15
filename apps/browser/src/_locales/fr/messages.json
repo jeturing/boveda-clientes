@@ -383,10 +383,10 @@
     "message": "Stockez, gérez et partagez des mots de passe de développement avec SEGRD Secrets Manager. Apprenez-en plus sur le site web segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Créez des expériences de connexion faciles et sécurisées à partir des mots de passe traditionnels avec Passwordless.dev. Apprenez-en plus sur le site web segrd.com."
+    "message": "Créez des expériences de connexion faciles et sécurisées à partir des mots de passe traditionnels avec SEGRD Passkeys. Apprenez-en plus sur le site web segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "SEGRD Familles gratuit"

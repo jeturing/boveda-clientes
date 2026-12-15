@@ -383,10 +383,10 @@
     "message": "Saugiai saugokite, tvarkykite ir dalinkitės kūrėjų slaptais duomenimis su „SEGRD Secrets Manager“. Sužinokite daugiau segrd.com svetainėje."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Sukurkite sklandžią ir saugią prisijungimo patirtį be tradicinių slaptažodžių su Passwordless.dev. Sužinokite daugiau segrd.com svetainėje."
+    "message": "Sukurkite sklandžią ir saugią prisijungimo patirtį be tradicinių slaptažodžių su SEGRD Passkeys. Sužinokite daugiau segrd.com svetainėje."
   },
   "freeBitwardenFamilies": {
     "message": "Nemokamas „SEGRD Families“"

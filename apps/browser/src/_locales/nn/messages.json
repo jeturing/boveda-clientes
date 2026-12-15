@@ -383,10 +383,10 @@
     "message": "Lagre, handsam og del utviklarlynndomar trygt med SEGRD Secrets Manager. Lær meir på segrd.com."
   },
   "passwordlessDotDev": {
-    "message": "Passwordless.dev"
+    "message": "SEGRD Passkeys"
   },
   "continueToPasswordlessDotDevPageDesc": {
-    "message": "Skap smidige og trygge innloggingsopplevingar utan tradisjonelle passord med Passwordless.dev. Lær meir på segrd.com."
+    "message": "Skap smidige og trygge innloggingsopplevingar utan tradisjonelle passord med SEGRD Passkeys. Lær meir på segrd.com."
   },
   "freeBitwardenFamilies": {
     "message": "Gratis SEGRD Families"
