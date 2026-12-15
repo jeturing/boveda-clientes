@@ -85,48 +85,23 @@ export const USER_CLOUD_REGION_KEY = new UserKeyDefinition<CloudRegion>(
  */
 export const PRODUCTION_REGIONS: RegionConfig[] = [
   {
+    // Bóveda SEGRD (fork jeturing/boveda-clientes): la única región de
+    // producción es la plataforma de la casa. La clave se mantiene en
+    // Region.US para no alterar la maquinaria de región por defecto;
+    // todas las URL apuntan a vault.segrd.com con el layout de un
+    // servidor autoalojado (/api, /identity, /icons, /notifications).
     key: Region.US,
-    domain: "bitwarden.com",
+    domain: "segrd.com",
     urls: {
-      base: null,
-      api: "https://api.bitwarden.com",
-      identity: "https://identity.bitwarden.com",
-      icons: "https://icons.bitwarden.net",
-      webVault: "https://vault.bitwarden.com",
-      notifications: "https://notifications.bitwarden.com",
-      events: "https://events.bitwarden.com",
-      scim: "https://scim.bitwarden.com",
-      send: "https://send.bitwarden.com",
-    },
-  },
-  {
-    key: Region.EU,
-    domain: "bitwarden.eu",
-    urls: {
-      base: null,
-      api: "https://api.bitwarden.eu",
-      identity: "https://identity.bitwarden.eu",
-      icons: "https://icons.bitwarden.eu",
-      webVault: "https://vault.bitwarden.eu",
-      notifications: "https://notifications.bitwarden.eu",
-      events: "https://events.bitwarden.eu",
-      scim: "https://scim.bitwarden.eu",
-      send: "https://vault.bitwarden.eu",
-    },
-  },
-  {
-    key: Region.Gov,
-    domain: "bitwarden-gov.com",
-    urls: {
-      base: null,
-      api: "https://api.bitwarden-gov.com",
-      identity: "https://identity.bitwarden-gov.com",
-      icons: "https://icons.bitwarden-gov.com",
-      webVault: "https://vault.bitwarden-gov.com",
-      notifications: "https://notifications.bitwarden-gov.com",
-      events: "https://events.bitwarden-gov.com",
-      scim: "https://scim.bitwarden-gov.com",
-      send: "https://send.bitwarden-gov.com",
+      base: "https://vault.segrd.com",
+      api: "https://vault.segrd.com/api",
+      identity: "https://vault.segrd.com/identity",
+      icons: "https://vault.segrd.com/icons",
+      webVault: "https://vault.segrd.com",
+      notifications: "https://vault.segrd.com/notifications",
+      events: "https://vault.segrd.com/events",
+      scim: "https://vault.segrd.com/scim",
+      send: "https://vault.segrd.com",
     },
   },
 ];

@@ -566,7 +566,7 @@ export class InputPasswordComponent implements OnInit {
 
         if (learnMore) {
           this.platformUtilsService.launchUri(
-            "https://bitwarden.com/help/attachments/#add-storage-space",
+            "https://segrd.com/help/attachments/#add-storage-space",
           );
         }
 

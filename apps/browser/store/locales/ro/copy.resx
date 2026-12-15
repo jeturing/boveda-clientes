@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Name" xml:space="preserve">
-    <value>Bitwarden Password Manager</value>
+    <value>Bóveda SEGRD</value>
   </data>
   <data name="Summary" xml:space="preserve">
-    <value>Acasă, la birou sau în deplasare, Bitwarden vă securizează cu ușurință toate parolele, cheile de acces și informațiile sensibile.</value>
+    <value>Acasă, la birou sau în deplasare, SEGRD vă securizează cu ușurință toate parolele, cheile de acces și informațiile sensibile.</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Recunoscut ca cel mai bun manager de parole de către PCMag, WIRED, The Verge, CNET, G2 și alții!
@@ -133,43 +133,43 @@ ACCESAȚI-VĂ DATELE, ORIUNDE, ORICÂND, PE ORICE DISPOZITIV
 Gestionați, stocați, securizați și partajați cu ușurință un număr nelimitat de parole pe un număr nelimitat de dispozitive fără restricții.
 
 TOATĂ LUMEA AR TREBUI SĂ Aibă INSTRUMENTELE PENTRU A FI ÎN SIGURANȚĂ ONLINE
-Utilizați Bitwarden gratuit, fără reclame sau vânzarea datelor. Bitwarden crede că toată lumea ar trebui să aibă capacitatea de a fi în siguranță online. Planurile Premium oferă acces la funcții avansate.
+Utilizați SEGRD gratuit, fără reclame sau vânzarea datelor. SEGRD crede că toată lumea ar trebui să aibă capacitatea de a fi în siguranță online. Planurile Premium oferă acces la funcții avansate.
 
 ÎMPUTERNICIȚI-VĂ ECHIPELE CU BITWARDEN
 Planurile pentru Teams și Enterprise vin cu funcții profesionale de business. Câteva exemple includ integrare SSO, auto-găzduire, integrare director și provizionare SCIM, politici globale, acces API, jurnale de evenimente și multe altele.
 
-Utilizați Bitwarden pentru a vă securiza forța de muncă și a partaja informații sensibile cu colegii.
+Utilizați SEGRD pentru a vă securiza forța de muncă și a partaja informații sensibile cu colegii.
 
 
-Mai multe motive pentru a alege Bitwarden:
+Mai multe motive pentru a alege SEGRD:
 
 Criptare de clasă mondială
 Parolele sunt protejate cu criptare avansată end-to-end (AES-256 biți, hashing cu sare și PBKDF2 SHA-256) astfel încât datele dvs. rămân sigure și private.
 
 Audituri terțe
-Bitwarden efectuează în mod regulat audituri de securitate complete de terță parte cu firme de securitate notabile. Aceste audituri anuale includ evaluări ale codului sursă și teste de penetrare pe IP-urile, serverele și aplicațiile web Bitwarden.
+SEGRD efectuează în mod regulat audituri de securitate complete de terță parte cu firme de securitate notabile. Aceste audituri anuale includ evaluări ale codului sursă și teste de penetrare pe IP-urile, serverele și aplicațiile web SEGRD.
 
 2FA avansat
 Securizați-vă autentificarea cu un autentificator terț, coduri trimise prin e-mail sau acreditări FIDO2 WebAuthn, cum ar fi o cheie de securitate hardware sau o cheie de acces.
 
-Bitwarden Send
+SEGRD Send
 Transmiteți date direct altora menținând securitatea criptată end-to-end și limitând expunerea.
 
 Generator integrat
 Creați parole lungi, complexe și distincte și nume de utilizator unice pentru fiecare site pe care îl vizitați. Integrați-vă cu furnizori de aliasuri de e-mail pentru confidențialitate suplimentară.
 
 Traduceri globale
-Traducerile Bitwarden există pentru mai mult de 60 de limbi, traduse de comunitatea globală prin Crowdin.
+Traducerile SEGRD există pentru mai mult de 60 de limbi, traduse de comunitatea globală prin Crowdin.
 
 Aplicații multiplatformă
-Securizați și partajați date sensibile în seiful dvs. Bitwarden de pe orice browser, dispozitiv mobil sau OS desktop și multe altele.
+Securizați și partajați date sensibile în seiful dvs. SEGRD de pe orice browser, dispozitiv mobil sau OS desktop și multe altele.
 
-Bitwarden securizează mai mult decât parole
-Soluțiile de gestionare a acreditărilor criptate end-to-end de la Bitwarden împuternicesc organizațiile să securizeze totul, inclusiv secretele dezvoltatorilor și experiențele cu chei de acces. Vizitați Bitwarden.com pentru a afla mai multe despre Bitwarden Secrets Manager și Bitwarden Passwordless.dev!
+SEGRD securizează mai mult decât parole
+Soluțiile de gestionare a acreditărilor criptate end-to-end de la SEGRD împuternicesc organizațiile să securizeze totul, inclusiv secretele dezvoltatorilor și experiențele cu chei de acces. Vizitați SEGRD.com pentru a afla mai multe despre SEGRD Secrets Manager și SEGRD Passwordless.dev!
 </value>
   </data>
   <data name="AssetTitle" xml:space="preserve">
-    <value>Acasă, la birou sau în deplasare, Bitwarden vă securizează cu ușurință toate parolele, cheile de acces și informațiile sensibile.</value>
+    <value>Acasă, la birou sau în deplasare, SEGRD vă securizează cu ușurință toate parolele, cheile de acces și informațiile sensibile.</value>
   </data>
   <data name="ScreenshotSync" xml:space="preserve">
     <value>Sincronizează și accesează seiful dvs. de pe multiple dispozitive</value>

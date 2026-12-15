@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Name" xml:space="preserve">
-    <value>Bitwarden Password Manager</value>
+    <value>Bóveda SEGRD</value>
   </data>
   <data name="Summary" xml:space="preserve">
-    <value>Sa bahay, sa trabaho, o kahit saan, madaling pinoprotektahan ng Bitwarden ang lahat ng iyong mga password, passkey, at sensitibong impormasyon.</value>
+    <value>Sa bahay, sa trabaho, o kahit saan, madaling pinoprotektahan ng SEGRD ang lahat ng iyong mga password, passkey, at sensitibong impormasyon.</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Kinikilala bilang pinakamahusay na password manager ng PCMag, WIRED, The Verge, CNET, G2, at iba pa!
@@ -133,42 +133,42 @@ I-ACCESS ANG IYONG DATA, SAANMAN, ANUMANG ORAS, SA ANUMANG DEVICE
 Madaling pamahalaan, iimbak, siguruhin, at ibahagi ang walang limitasyong password sa walang limitasyong device nang walang mga paghihigpit.
 
 LAHAT AY DAPAT MAGKAROON NG MGA TOOL UPANG MANATILING LIGTAS ONLINE
-Gamitin ang Bitwarden nang libre nang walang mga ad o pagbebenta ng data. Naniniwala ang Bitwarden na ang lahat ay dapat magkaroon ng kakayahang manatiling ligtas online. Ang mga Premium plan ay nag-aalok ng access sa mga advanced na feature.
+Gamitin ang SEGRD nang libre nang walang mga ad o pagbebenta ng data. Naniniwala ang SEGRD na ang lahat ay dapat magkaroon ng kakayahang manatiling ligtas online. Ang mga Premium plan ay nag-aalok ng access sa mga advanced na feature.
 
 PAGYAMANIN ANG IYONG MGA TEAM SA BITWARDEN
 Ang mga Plan para sa Teams at Enterprise ay may kasamang mga propesyonal na feature sa negosyo. Ang ilang mga halimbawa ay kinabibilangan ng SSO integration, self-hosting, directory integration at SCIM provisioning, global policies, API access, event logs, at higit pa.
 
-Gamitin ang Bitwarden upang siguruhin ang iyong workforce at ibahagi ang sensitibong impormasyon sa mga kasamahan.
+Gamitin ang SEGRD upang siguruhin ang iyong workforce at ibahagi ang sensitibong impormasyon sa mga kasamahan.
 
 
-Higit pang mga dahilan upang piliin ang Bitwarden:
+Higit pang mga dahilan upang piliin ang SEGRD:
 
 World-Class Encryption
 Ang mga password ay protektado ng advanced end-to-end encryption (AES-256 bit, salted hashing, at PBKDF2 SHA-256) upang ang iyong data ay manatiling secure at pribado.
 
 3rd-party Audits
-Ang Bitwarden ay regular na nagsasagawa ng komprehensibong third-party security audit sa mga kilalang security firm. Ang mga taunang audit na ito ay kinabibilangan ng source code assessment at penetration testing sa mga Bitwarden IP, server, at web application.
+Ang SEGRD ay regular na nagsasagawa ng komprehensibong third-party security audit sa mga kilalang security firm. Ang mga taunang audit na ito ay kinabibilangan ng source code assessment at penetration testing sa mga SEGRD IP, server, at web application.
 
 Advanced 2FA
 Siguruhin ang iyong login gamit ang third-party authenticator, emailed code, o FIDO2 WebAuthn credentials tulad ng hardware security key o passkey.
 
-Bitwarden Send
+SEGRD Send
 Magpadala ng data nang direkta sa iba habang pinapanatili ang end-to-end encrypted security at nililimitahan ang exposure.
 
 Built-in Generator
 Gumawa ng mahaba, kumplikado, at natatanging password at unique username para sa bawat site na binibisita mo. Isama sa mga email alias provider para sa karagdagang privacy.
 
 Global Translations
-Ang mga pagsasalin ng Bitwarden ay umiiral para sa higit sa 60 mga wika, isinalin ng global community sa pamamagitan ng Crowdin.
+Ang mga pagsasalin ng SEGRD ay umiiral para sa higit sa 60 mga wika, isinalin ng global community sa pamamagitan ng Crowdin.
 
 Cross-Platform Applications
-Siguruhin at ibahagi ang sensitibong data sa loob ng iyong Bitwarden Vault mula sa anumang browser, mobile device, o desktop OS, at higit pa.
+Siguruhin at ibahagi ang sensitibong data sa loob ng iyong SEGRD Vault mula sa anumang browser, mobile device, o desktop OS, at higit pa.
 
-Ang Bitwarden ay hindi lamang mga password ang sinisiguro
-Ang end-to-end encrypted credential management solutions mula sa Bitwarden ay nagbibigay-kapangyarihan sa mga organisasyon na siguruhin ang lahat, kabilang ang mga developer secret at passkey experience. Bisitahin ang Bitwarden.com upang matuto nang higit pa tungkol sa Bitwarden Secrets Manager at Bitwarden Passwordless.dev!</value>
+Ang SEGRD ay hindi lamang mga password ang sinisiguro
+Ang end-to-end encrypted credential management solutions mula sa SEGRD ay nagbibigay-kapangyarihan sa mga organisasyon na siguruhin ang lahat, kabilang ang mga developer secret at passkey experience. Bisitahin ang SEGRD.com upang matuto nang higit pa tungkol sa SEGRD Secrets Manager at SEGRD Passwordless.dev!</value>
   </data>
   <data name="AssetTitle" xml:space="preserve">
-    <value>Sa bahay, sa trabaho, o kahit saan, madaling pinoprotektahan ng Bitwarden ang lahat ng iyong mga password, passkey, at sensitibong impormasyon.</value>
+    <value>Sa bahay, sa trabaho, o kahit saan, madaling pinoprotektahan ng SEGRD ang lahat ng iyong mga password, passkey, at sensitibong impormasyon.</value>
   </data>
   <data name="ScreenshotSync" xml:space="preserve">
     <value>I-sync at i-access ang iyong kahadeyero mula sa maraming mga aparato</value>

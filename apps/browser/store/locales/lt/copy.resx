@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Name" xml:space="preserve">
-    <value>Bitwarden slaptažodžių tvarkyklė</value>
+    <value>SEGRD slaptažodžių tvarkyklė</value>
   </data>
   <data name="Summary" xml:space="preserve">
-    <value>Namuose, darbe ar kelyje Bitwarden lengvai apsaugo visus jūsų slaptažodžius, prieigos raktus ir neskelbtiną informaciją.</value>
+    <value>Namuose, darbe ar kelyje SEGRD lengvai apsaugo visus jūsų slaptažodžius, prieigos raktus ir neskelbtiną informaciją.</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>PCMag, WIRED, The Verge, CNET, G2 ir kitų pripažinta geriausia slaptažodžių tvarkykle!
@@ -133,43 +133,43 @@ PRIEIGA PRIE JŪSŲ DUOMENŲ BET KUR, BET KADA IR BET KOKIAME ĮTAISE
 Lengvai valdykite, saugokite, apsaugokite ir bendrinkite neribotą slaptažodžių skaičių neribotame skaičiuje įrenginių be apribojimų.
 
 VISI TURĖTŲ TURĖTI ĮRANKIUS, KAD BŪTŲ SAUGŪS INTERNETE
-Naudokite Bitwarden nemokamai be jokių reklamų ar duomenų pardavimo. Bitwarden tiki, kad visi turėtų turėti galimybę išlikti saugūs internete. Premium planai suteikia prieigą prie pažangių funkcijų.
+Naudokite SEGRD nemokamai be jokių reklamų ar duomenų pardavimo. SEGRD tiki, kad visi turėtų turėti galimybę išlikti saugūs internete. Premium planai suteikia prieigą prie pažangių funkcijų.
 
 SUTEIKITE SAVO KOMANDOMS GALIMYBES NAUDODAMI BITWARDEN
 „Teams“ ir „Enterprise“ planai apima profesionalias verslo funkcijas. Kai kurie pavyzdžiai: SSO integravimas, savarankiškas priegloba, katalogų integravimas ir SCIM parengimas, visuotinės strategijos, API prieiga, įvykių žurnalai ir kt.
 
-Naudokite Bitwarden, kad apsaugotumėte savo darbo jėgą ir bendrintumėte slaptą informaciją su kolegomis.
+Naudokite SEGRD, kad apsaugotumėte savo darbo jėgą ir bendrintumėte slaptą informaciją su kolegomis.
 
 
-Daugiau priežasčių pasirinkti Bitwarden:
+Daugiau priežasčių pasirinkti SEGRD:
 
 Pasaulinio lygio šifravimas
 Slaptažodžiai yra apsaugoti pažangiu šifravimu (AES-256 bit, salted hashing, ir PBKDF2 SHA-256), todėl jūsų duomenys išlieka saugūs ir privatūs.
 
 Trečiųjų šalių auditai
-Bitwarden reguliariai atlieka išsamius trečiųjų šalių saugumo auditus su žinomomis saugumo įmonėmis. Šie kasmetiniai auditai apima šaltinio kodo vertinimus ir įsiskverbimo testus Bitwarden IP, serveriuose ir žiniatinklio programose.
+SEGRD reguliariai atlieka išsamius trečiųjų šalių saugumo auditus su žinomomis saugumo įmonėmis. Šie kasmetiniai auditai apima šaltinio kodo vertinimus ir įsiskverbimo testus SEGRD IP, serveriuose ir žiniatinklio programose.
 
 Išplėstinė 2FA
 Apsaugokite savo prisijungimą naudodami trečiosios šalies autentifikavimo priemonę, el. paštu siunčiamus kodus arba FIDO2 WebAuthn kredencialus, pvz., aparatinės įrangos saugos raktą arba prieigos raktą.
 
-Bitwarden Siųsti
+SEGRD Siųsti
 Perduokite duomenis tiesiogiai kitiems, išlaikydami visišką šifruotą saugumą ir apribodami poveikį.
 
 Įmontuotas generatorius
 Sukurkite ilgus, sudėtingus ir skirtingus slaptažodžius bei unikalius naudotojų vardus kiekvienai svetainei, kurią lankotės. Integruokite su el. pašto pseudonimų teikėjais, kad būtų užtikrintas papildomas privatumas.
 
 Visuotiniai vertimai
-Bitwarden vertimai egzistuoja daugiau nei 60 kalbų, išversti pasaulinės bendruomenės per „Crowdin“.
+SEGRD vertimai egzistuoja daugiau nei 60 kalbų, išversti pasaulinės bendruomenės per „Crowdin“.
 
 Kelių platformų taikomosios programos
-Saugiai ir bendrinkite neskelbtinus duomenis savo Bitwarden saugykloje iš bet kurios naršyklės, mobiliojo įrenginio ar darbalaukio OS ir dar daugiau.
+Saugiai ir bendrinkite neskelbtinus duomenis savo SEGRD saugykloje iš bet kurios naršyklės, mobiliojo įrenginio ar darbalaukio OS ir dar daugiau.
 
-Bitwarden apsaugo ne tik slaptažodžius
-Bitwarden galutinio šifravimo kredencialų valdymo sprendimai suteikia organizacijoms galimybę apsaugoti viską, įskaitant kūrėjų paslaptis ir passkey patirtį. Apsilankykite Bitwarden.com, kad sužinotumėte daugiau apie Bitwarden Secrets Manager ir Bitwarden Passwordless.dev!
+SEGRD apsaugo ne tik slaptažodžius
+SEGRD galutinio šifravimo kredencialų valdymo sprendimai suteikia organizacijoms galimybę apsaugoti viską, įskaitant kūrėjų paslaptis ir passkey patirtį. Apsilankykite SEGRD.com, kad sužinotumėte daugiau apie SEGRD Secrets Manager ir SEGRD Passwordless.dev!
 </value>
   </data>
   <data name="AssetTitle" xml:space="preserve">
-    <value>Namuose, darbe ar kelyje Bitwarden lengvai apsaugo visus jūsų slaptažodžius, prieigos raktus ir neskelbtiną informaciją.</value>
+    <value>Namuose, darbe ar kelyje SEGRD lengvai apsaugo visus jūsų slaptažodžius, prieigos raktus ir neskelbtiną informaciją.</value>
   </data>
   <data name="ScreenshotSync" xml:space="preserve">
     <value>Pasiekite savo saugyklą iš kelių įrenginių</value>

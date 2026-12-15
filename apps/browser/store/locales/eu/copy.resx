@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Name" xml:space="preserve">
-    <value>Bitwarden Password Manager</value>
+    <value>Bóveda SEGRD</value>
   </data>
   <data name="Summary" xml:space="preserve">
-    <value>Etxean, lanean edo bidaian, Bitwarden-ek erraz babesten ditu zure pasahitz, pasagako eta informazio sentikor guztiak.</value>
+    <value>Etxean, lanean edo bidaian, SEGRD-ek erraz babesten ditu zure pasahitz, pasagako eta informazio sentikor guztiak.</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>PCMag, WIRED, The Verge, CNET, G2 eta beste batzuek pasahitz-kudeatzailerik onena bezala aitortua!
@@ -133,42 +133,42 @@ ATZITU ZURE DATUAK, EDONON, EDOZEIN UNETAN, EDOZEIN GAILUTAN
 Erraz kudeatu, gorde, babestu eta partekatu mugarik gabeko pasahitzak mugarik gabeko gailuetan murrizketarik gabe.
 
 DENOK ZAUDEN SEGURU SAREAN TRESNAK IZAN BEHAR DITU
-Erabili Bitwarden doan iragarkirik gabe edo daturik saldu gabe. Bitwarden-ek uste du denek sarean seguru egoteko gaitasuna izan behar dutela. Premium planek funtzio aurreratuak atzitzeko aukera ematen dute.
+Erabili SEGRD doan iragarkirik gabe edo daturik saldu gabe. SEGRD-ek uste du denek sarean seguru egoteko gaitasuna izan behar dutela. Premium planek funtzio aurreratuak atzitzeko aukera ematen dute.
 
 INDARTU ZURE TALDEAK BITWARDEN-EKIN
 Taldeentzako eta Enpresentzako planek negozio-funtzio profesionalak dakartzate. Adibide batzuk: SSO integrazioa, norbere ostalaritza, direktorio-integrazioa eta SCIM hornikuntza, politika globalak, API sarbidea, gertaera-erregistroak eta gehiago.
 
-Erabili Bitwarden zure lan-indarra babesteko eta informazio sentikorra lankideekin partekatzeko.
+Erabili SEGRD zure lan-indarra babesteko eta informazio sentikorra lankideekin partekatzeko.
 
 
-Bitwarden aukeratzeko arrazoi gehiago:
+SEGRD aukeratzeko arrazoi gehiago:
 
 Mundu-mailako zifratzea
 Pasahitzak muturretik muturrera zifratze aurreratuarekin babesten dira (AES-256 bit, gatzatutako hashinga eta PBKDF2 SHA-256), zure datuak seguru eta pribatu egon daitezen.
 
 Hirugarrenen auditoretzak
-Bitwarden-ek aldian-aldian hirugarrenen segurtasun-auditoretzak egiten ditu segurtasun-enpresa ospetsuekin. Urteko auditoretza hauek iturburu-kodearen ebaluazioak eta penetrazio-probak barne hartzen dituzte Bitwarden IP, zerbitzari eta web aplikazioetan.
+SEGRD-ek aldian-aldian hirugarrenen segurtasun-auditoretzak egiten ditu segurtasun-enpresa ospetsuekin. Urteko auditoretza hauek iturburu-kodearen ebaluazioak eta penetrazio-probak barne hartzen dituzte SEGRD IP, zerbitzari eta web aplikazioetan.
 
 2FA aurreratua
 Babestu zure saio-hasiera hirugarrenen autentifikatzaile batekin, helbide elektronikoz bidalitako kodeekin edo FIDO2 WebAuthn kredentzialekin, hala nola hardware segurtasun-gakoa edo pasagakoa.
 
-Bitwarden Send
+SEGRD Send
 Bidali datuak zuzenean beste batzuei muturretik muturrera zifratutako segurtasuna mantenduz eta esposizioa mugatuz.
 
 Sortzaile integratua
 Sortu pasahitz luze, konplexu eta desberdinak eta erabiltzaile-izen bakarrak bisitatzen duzun gune bakoitzerako. Integratu helbide elektroniko alias hornitzaileekin pribatutasun gehiagorako.
 
 Itzulpen globalak
-Bitwarden-en itzulpenak 60 hizkuntza baino gehiagotarako daude, komunitate globalak Crowdin bidez itzulita.
+SEGRD-en itzulpenak 60 hizkuntza baino gehiagotarako daude, komunitate globalak Crowdin bidez itzulita.
 
 Plataforma anitzeko aplikazioak
-Babestu eta partekatu datu sentikorrak zure Bitwarden Kutxan edozein nabigatzaile, mugikor edo mahaigaineko sistematik, eta gehiago.
+Babestu eta partekatu datu sentikorrak zure SEGRD Kutxan edozein nabigatzaile, mugikor edo mahaigaineko sistematik, eta gehiago.
 
-Bitwarden-ek pasahitzak baino gehiago babesten ditu
-Bitwarden-en muturretik muturrera zifratutako kredentzial-kudeaketaren soluzioek erakundeei dena babesteko aukera ematen diete, garatzaileen sekretuak eta pasagako esperientziak barne. Bisitatu Bitwarden.com Bitwarden Secrets Manager eta Bitwarden Passwordless.dev-ri buruz gehiago jakiteko!</value>
+SEGRD-ek pasahitzak baino gehiago babesten ditu
+SEGRD-en muturretik muturrera zifratutako kredentzial-kudeaketaren soluzioek erakundeei dena babesteko aukera ematen diete, garatzaileen sekretuak eta pasagako esperientziak barne. Bisitatu SEGRD.com SEGRD Secrets Manager eta SEGRD Passwordless.dev-ri buruz gehiago jakiteko!</value>
   </data>
   <data name="AssetTitle" xml:space="preserve">
-    <value>Etxean, lanean edo bidaian, Bitwarden-ek erraz babesten ditu zure pasahitz, pasagako eta informazio sentikor guztiak.</value>
+    <value>Etxean, lanean edo bidaian, SEGRD-ek erraz babesten ditu zure pasahitz, pasagako eta informazio sentikor guztiak.</value>
   </data>
   <data name="ScreenshotSync" xml:space="preserve">
     <value>Sinkronizatu eta sartu zure kutxa gotorrean hainbat gailutatik</value>

@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Name" xml:space="preserve">
-    <value>Bitwarden Password Manager</value>
+    <value>Bóveda SEGRD</value>
   </data>
   <data name="Summary" xml:space="preserve">
-    <value>Kod kuće, na poslu ili u pokretu, Bitwarden lako štiti sve vaše lozinke, pristupne ključeve i osjetljive informacije.</value>
+    <value>Kod kuće, na poslu ili u pokretu, SEGRD lako štiti sve vaše lozinke, pristupne ključeve i osjetljive informacije.</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Prepoznat kao najbolji upravitelj lozinkama od strane PCMag, WIRED, The Verge, CNET, G2 i drugih!
@@ -133,42 +133,42 @@ PRISTUPITE SVOJIM PODACIMA, BILO GDJE, BILO KADA, NA BILO KOM UREĐAJU
 Lako upravljajte, pohranjujte, osiguravajte i dijelite neograničen broj lozinki na neograničenom broju uređaja bez ograničenja.
 
 SVAKO TREBA IMATI ALATE DA OSTANE SIGURAN ONLINE
-Koristite Bitwarden besplatno bez reklama ili prodaje podataka. Bitwarden vjeruje da svako treba imati mogućnost da ostane siguran online. Premium planovi nude pristup naprednim funkcijama.
+Koristite SEGRD besplatno bez reklama ili prodaje podataka. SEGRD vjeruje da svako treba imati mogućnost da ostane siguran online. Premium planovi nude pristup naprednim funkcijama.
 
 OSNAŽITE SVOJE TIMOVE S BITWARDENOM
 Planovi za timove i preduzeća dolaze s profesionalnim poslovnim funkcijama. Neki primjeri uključuju SSO integraciju, samohostovanje, integraciju direktorija i SCIM provisioning, globalne politike, API pristup, evidenciju događaja i više.
 
-Koristite Bitwarden da osigurate svoju radnu snagu i podijelite osjetljive informacije s kolegama.
+Koristite SEGRD da osigurate svoju radnu snagu i podijelite osjetljive informacije s kolegama.
 
 
-Više razloga za odabir Bitwardena:
+Više razloga za odabir SEGRDa:
 
 Šifrovanje svjetske klase
 Lozinke su zaštićene naprednim end-to-end šifrovanjem (AES-256 bit, salted hashing i PBKDF2 SHA-256) tako da vaši podaci ostaju sigurni i privatni.
 
 Revizije trećih strana
-Bitwarden redovno provodi sveobuhvatne sigurnosne revizije trećih strana s poznatim sigurnosnim firmama. Ove godišnje revizije uključuju procjene izvornog koda i penetracijsko testiranje na Bitwarden IP-ovima, serverima i web aplikacijama.
+SEGRD redovno provodi sveobuhvatne sigurnosne revizije trećih strana s poznatim sigurnosnim firmama. Ove godišnje revizije uključuju procjene izvornog koda i penetracijsko testiranje na SEGRD IP-ovima, serverima i web aplikacijama.
 
 Napredna 2FA
 Osigurajte svoju prijavu s autentifikatorom treće strane, kodovima poslanim e-poštom ili FIDO2 WebAuthn akreditivima kao što je hardverski sigurnosni ključ ili pristupni ključ.
 
-Bitwarden Send
+SEGRD Send
 Prenosite podatke direktno drugima uz održavanje end-to-end šifrovane sigurnosti i ograničeno izlaganje.
 
 Ugrađeni generator
 Kreirajte duge, složene i različite lozinke i jedinstvena korisnička imena za svaku stranicu koju posjetite. Integrirajte s pružateljima aliasa e-pošte za dodatnu privatnost.
 
 Globalni prijevodi
-Bitwarden prijevodi postoje za više od 60 jezika, prevedeni od strane globalne zajednice putem Crowdina.
+SEGRD prijevodi postoje za više od 60 jezika, prevedeni od strane globalne zajednice putem Crowdina.
 
 Cross-platform aplikacije
-Sigurno dijelite osjetljive podatke unutar svog Bitwarden sefa s bilo kojeg preglednika, mobilnog uređaja ili desktop OS-a i više.
+Sigurno dijelite osjetljive podatke unutar svog SEGRD sefa s bilo kojeg preglednika, mobilnog uređaja ili desktop OS-a i više.
 
-Bitwarden osigurava više od samo lozinki
-End-to-end šifrovana rješenja za upravljanje akreditivima od Bitwardena osnažuju organizacije da osiguraju sve, uključujući razvojne tajne i iskustva s pristupnim ključevima. Posjetite Bitwarden.com da saznate više o Bitwarden Secrets Manager i Bitwarden Passwordless.dev!</value>
+SEGRD osigurava više od samo lozinki
+End-to-end šifrovana rješenja za upravljanje akreditivima od SEGRDa osnažuju organizacije da osiguraju sve, uključujući razvojne tajne i iskustva s pristupnim ključevima. Posjetite SEGRD.com da saznate više o SEGRD Secrets Manager i SEGRD Passwordless.dev!</value>
   </data>
   <data name="AssetTitle" xml:space="preserve">
-    <value>Kod kuće, na poslu ili u pokretu, Bitwarden lako štiti sve vaše lozinke, pristupne ključeve i osjetljive informacije.</value>
+    <value>Kod kuće, na poslu ili u pokretu, SEGRD lako štiti sve vaše lozinke, pristupne ključeve i osjetljive informacije.</value>
   </data>
   <data name="ScreenshotSync" xml:space="preserve">
     <value>Sinhronizujte i pristupite svom sefu s više uređaja</value>

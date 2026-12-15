@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Name" xml:space="preserve">
-    <value>Bitwarden Password Manager</value>
+    <value>Bóveda SEGRD</value>
   </data>
   <data name="Summary" xml:space="preserve">
-    <value>Heime, på jobb eller på farten, sikrar Bitwarden enkelt alle passorda, passnøklane og sensitive opplysningane dine.</value>
+    <value>Heime, på jobb eller på farten, sikrar SEGRD enkelt alle passorda, passnøklane og sensitive opplysningane dine.</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Anerkjend som den beste passordhandsamaren av PCMag, WIRED, The Verge, CNET, G2 og fleire!
@@ -133,42 +133,42 @@ FÅ TILGANG TIL DATAANE DINE, OVERALT, NÅR SOM HELST, PÅ EI KVAR EINING
 Handsam, lagre, sikre og del ubegrensa med passord på tvers av ubegrensa einingar utan restriksjonar.
 
 ALLE BØR HA VERKTØYA FOR Å HALDE SEG TRYGGE PÅ NETT
-Bruk Bitwarden gratis utan annonsar eller sal av data. Bitwarden meiner alle bør ha evna til å halde seg trygge på nett. Premium-planar gir tilgang til avanserte funksjonar.
+Bruk SEGRD gratis utan annonsar eller sal av data. SEGRD meiner alle bør ha evna til å halde seg trygge på nett. Premium-planar gir tilgang til avanserte funksjonar.
 
 STYRK TEAMA DINE MED BITWARDEN
 Planar for Teams og Enterprise kjem med profesjonelle verksemdsfunksjonar. Nokre døme inkluderer SSO-integrering, sjølvdrift, katalogintegrering og SCIM-provisjonering, globale retningslinjer, API-tilgang, hendingsloggar og meir.
 
-Bruk Bitwarden for å sikre arbeidsstyrken din og dele sensitive opplysningar med kollegaer.
+Bruk SEGRD for å sikre arbeidsstyrken din og dele sensitive opplysningar med kollegaer.
 
 
-Fleire grunnar til å velje Bitwarden:
+Fleire grunnar til å velje SEGRD:
 
 Verdsklasse-kryptering
 Passord er verna med avansert ende-til-ende-kryptering (AES-256 bit, salta hashing og PBKDF2 SHA-256) slik at dataa dine held seg trygge og private.
 
 Tredjepartsrevisjonar
-Bitwarden gjennomfører jamleg omfattande tredjeparts tryggingsrevisjonar med kjende tryggingsfirma. Desse årlege revisjonane inkluderer kjeldekodevurderingar og penetrasjonstesting på tvers av Bitwarden IP-ar, tenarar og nettapplikasjonar.
+SEGRD gjennomfører jamleg omfattande tredjeparts tryggingsrevisjonar med kjende tryggingsfirma. Desse årlege revisjonane inkluderer kjeldekodevurderingar og penetrasjonstesting på tvers av SEGRD IP-ar, tenarar og nettapplikasjonar.
 
 Avansert 2FA
 Sikre innlogginga di med ein tredjeparts autentiseringsapp, e-postkodar eller FIDO2 WebAuthn-legitimasjon som ein maskinvare tryggingsnøkkel eller passnøkkel.
 
-Bitwarden Send
+SEGRD Send
 Overfør data direkte til andre medan du opprettheld ende-til-ende-kryptert tryggleik og avgrensar eksponering.
 
 Innebygd generator
 Lag lange, komplekse og særeigne passord og unike brukarnamn for kvar nettstad du besøkjer. Integrer med e-postalias-leverandørar for ekstra personvern.
 
 Globale omsetjingar
-Bitwarden-omsetjingar finst for meir enn 60 språk, omsette av det globale samfunnet gjennom Crowdin.
+SEGRD-omsetjingar finst for meir enn 60 språk, omsette av det globale samfunnet gjennom Crowdin.
 
 Plattformuavhengige applikasjonar
-Sikre og del sensitive data i Bitwarden-kvelven din frå ein kvar nettlesar, mobil eining eller skrivebords-OS, og meir.
+Sikre og del sensitive data i SEGRD-kvelven din frå ein kvar nettlesar, mobil eining eller skrivebords-OS, og meir.
 
-Bitwarden sikrar meir enn berre passord
-Ende-til-ende-krypterte påloggingsdetaljhandsamingsløysingar frå Bitwarden gjer organisasjonar i stand til å sikre alt, inkludert utviklarlynndomar og passnøkkelopplevingar. Besøk Bitwarden.com for å lære meir om Bitwarden Secrets Manager og Bitwarden Passwordless.dev!</value>
+SEGRD sikrar meir enn berre passord
+Ende-til-ende-krypterte påloggingsdetaljhandsamingsløysingar frå SEGRD gjer organisasjonar i stand til å sikre alt, inkludert utviklarlynndomar og passnøkkelopplevingar. Besøk SEGRD.com for å lære meir om SEGRD Secrets Manager og SEGRD Passwordless.dev!</value>
   </data>
   <data name="AssetTitle" xml:space="preserve">
-    <value>Heime, på jobb eller på farten, sikrar Bitwarden enkelt alle passorda, passnøklane og sensitive opplysningane dine.</value>
+    <value>Heime, på jobb eller på farten, sikrar SEGRD enkelt alle passorda, passnøklane og sensitive opplysningane dine.</value>
   </data>
   <data name="ScreenshotSync" xml:space="preserve">
     <value>Synkroniser og få tilgang til kvelven din frå fleire einingar</value>
